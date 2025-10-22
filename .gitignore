@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+
+
+# Environment files
+.env
+
+# Logs
+logs/
+*.log
+
+# TypeScript cache
+*.tsbuildinfo
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store

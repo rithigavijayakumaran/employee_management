@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    /* Environment Settings */
+    "module": "commonjs",            // ✅ simpler for Node CLI
+    "target": "es2020",              // ✅ good modern JS target for Node
+    "lib": ["es2020"],               // ✅ include modern JS features
+    "types": ["node"],               // ✅ gives access to readline, fs, etc.
+
+    /* Output & Debugging */
+    "sourceMap": true,
+    "declaration": false,            // no need unless publishing as a library
+
+    /* Type Checking */
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "skipLibCheck": true,
+
+    /* Other */
+    "esModuleInterop": true,         // ✅ allows default imports like import readline from "readline"
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}
